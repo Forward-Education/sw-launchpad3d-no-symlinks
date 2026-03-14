@@ -1,3 +1,22 @@
+## Launchpad3d.ca
+
+A fork of version 3.3.1 of Grid:Space / Kiri:Moto.  This fork is to support 3D printers sold by InkSmith/Forward Education to school districts who require online slicing only.  No installs allowed.  At this time the following printers are supported:
+
+* InkSmith Orbit
+* Cubicon Style
+* Cubicon Style Plus
+* Cubicon Single
+* Cubicon Single Plus
+* InkSmith Makerforge
+* Flashforge Adventurer 5M Pro (AD5M Pro)
+
+To test locally, clone this repo and run:
+```
+~/.local/bin/gs-app-server --debug
+```
+
+What follows is the original Grid.Space Documentation
+
 ## Grid.Space Web Applications
 
 [![Website](https://img.shields.io/website?url=https%3A%2F%2Fgrid.space%2F)](https://grid.space/kiri/)
