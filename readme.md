@@ -10,6 +10,11 @@ A fork of version 3.3.1 of Grid:Space / Kiri:Moto.  This fork is to support 3D p
 * InkSmith Makerforge
 * Flashforge Adventurer 5M Pro (AD5M Pro)
 
+To test locally, clone this repo and run:
+```
+~/.local/bin/gs-app-server --debug
+```
+
 What follows is the original Grid.Space Documentation
 
 ## Grid.Space Web Applications
