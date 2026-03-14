@@ -2,13 +2,13 @@
 
 A fork of version 3.3.1 of Grid:Space / Kiri:Moto.  This fork is to support 3D printers sold by InkSmith/Forward Education to school districts who require online slicing only.  No installs allowed.  At this time the following printers are supported:
 
-*InkSmith Orbit
-*Cubicon Style
-*Cubicon Style Plus
-*Cubicon Single
-*Cubicon Single Plus
-*InkSmith Makerforge
-*Flashforge Adventurer 5M Pro (AD5M Pro)
+* InkSmith Orbit
+* Cubicon Style
+* Cubicon Style Plus
+* Cubicon Single
+* Cubicon Single Plus
+* InkSmith Makerforge
+* Flashforge Adventurer 5M Pro (AD5M Pro)
 
 What follows is the original Grid.Space Documentation
 
